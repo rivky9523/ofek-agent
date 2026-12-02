@@ -1,13 +1,13 @@
 # דוח: ניטור סוכן השירות
 
-שמות: רבקי פרץ ויהודית פולק
+שם: רבקי פרץ ויהודית פולק
 
 ## 1. מה ראיתי ב־Langfuse (שלב 2)
 
 קישורים ציבוריים לשני traces. בתוך ה־trace: התפריט ⋯ ← Make Public ← Copy share link.
 
-- קישור ל־trace עם קריאה לכלי:
-- קישור ל־trace עם שגיאה בכלי:
+- קישור ל־trace עם קריאה לכלי: https://cloud.langfuse.com/project/cmx58mwa000zead0ek8cq5ysc/traces/ff7756c0fdbf5643680eb86a1099807e?observation=82a7633c21f9b3da
+- קישור ל־trace עם שגיאה בכלי: https://cloud.langfuse.com/project/cmx58mwa000zead0ek8cq5ysc/traces/c03c7f6c2f408465deba408c5f4272b9?observation=9b4c4322d87ca553
 
 צילום מסך של session אחד עם יותר מתור אחד: `screenshots/session.png`
 

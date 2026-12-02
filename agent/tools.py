@@ -9,9 +9,9 @@ from agent.config import Clock, LIVE
 from agent.kb import KnowledgeBase
 
 # ---- settings you will measure in step 5 -------------------------------------------------------------
-SEARCH_FULL_DOCS = False      # step 5: was True. Only the matching sections go into the context, not whole documents
+SEARCH_FULL_DOCS = False      # after measurement: only matching sections go into the model context
 SEARCH_TOP_K = 5
-PARALLEL_SLOT_LOOKUP = True   # step 5: was False. Ask the three branches at once: wait for the slowest, not the sum
+PARALLEL_SLOT_LOOKUP = True   # after measurement: ask branches concurrently
 # -------------------------------------------------------------------------------------------------------
 
 BRANCHES = ["תל אביב", "חיפה", "באר שבע"]
